@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f3b32"><meta name="robots" content="noindex">
+<title>Classic Villa | Owner Dashboard</title>
+<link rel="stylesheet" href="admin.css">
+</head>
+<body class="admin">
+<aside class="side">
+  <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 64 64" role="img" aria-label="Classic Villa emblem"><path d="M7 48 23 29l9 10 8-9 17 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 37 32 20l16 17M20 35v17h24V35M28 52V41h8v11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 56h46" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="50" cy="13" r="4" fill="#c89b62"/></svg></span><span class="brand-text"><b>CLASSIC VILLA</b><small>OWNER DASHBOARD</small></span></a>
+  <nav><a class="active" href="#overview">◈ Overview</a><a href="#enquiriesPanel">✉ Enquiries</a><a href="#property">⌂ Property</a><a href="index.html">↗ Website</a></nav>
+  <div class="side-foot">TEKVALI · MAHABALESHWAR<br>Santosh Dhebe · 9405250250</div>
+</aside>
+<main class="main" id="overview">
+  <header class="head"><div><h1>Villa overview</h1><p id="today"></p></div><a class="btn btn-primary btn-sm" href="index.html" target="_blank">View website ↗</a></header>
+  <section class="stats"><article class="stat s1"><span class="stat-icon">✉</span><small>Total enquiries</small><strong id="sTotal">0</strong><em>Saved in this browser</em></article><article class="stat s2"><span class="stat-icon">★</span><small>New</small><strong id="sNew">0</strong><em>Waiting for a reply</em></article><article class="stat s3"><span class="stat-icon">✓</span><small>Confirmed</small><strong id="sConfirmed">0</strong><em>Marked by you</em></article><article class="stat s4"><span class="stat-icon">⌂</span><small>Upcoming check-ins</small><strong id="sUpcoming">0</strong><em>Confirmed, from today</em></article></section>
+  <section class="panel" id="enquiriesPanel">
+    <div class="panel-head"><div><h2>Guest enquiries</h2><p>Update the status, reply on WhatsApp or call the guest.</p></div><button class="btn btn-light btn-sm" id="exportBtn" type="button">Export CSV</button></div>
+    <div class="tools"><input id="search" type="search" placeholder="Search name or phone" aria-label="Search enquiries"><select id="filter" aria-label="Filter by status"><option value="">All statuses</option><option>New</option><option>Contacted</option><option>Confirmed</option><option>Cancelled</option></select></div>
+    <div id="enquiries"></div>
+  </section>
+  <section class="panel property" id="property">
+    <img src="assets/exterior-02.jpg" alt="Classic Villa at dusk">
+    <div><h2>Classic Villa Mahabaleshwar</h2>
+      <dl><div><dt>Stay type</dt><dd>Entire 3 BHK villa</dd></div><div><dt>Location</dt><dd>Tekvali Village, Mahabaleshwar–Medha Road, Satara, Maharashtra</dd></div><div><dt>Owner</dt><dd>Santosh Dhebe</dd></div><div><dt>Phone / WhatsApp</dt><dd><a href="tel:+919405250250">+91 94052 50250</a></dd></div></dl>
+      <a class="btn btn-dark btn-sm" target="_blank" rel="noopener" href="https://maps.app.goo.gl/yRejhwMqygBD4yYe7">Open directions ↗</a></div>
+  </section>
+  <p class="note"><b>Note:</b> this page lists only enquiries submitted in this same browser. Enquiries from guests' own phones reach you on WhatsApp. A shared database and login are needed to collect them here.</p>
+</main>
+<script src="admin.js"></script>
+</body></html>
